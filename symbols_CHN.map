@@ -2585,7 +2585,7 @@
 8005d1c0 00000008 8005d1c0 0 getNextDemoNo__13daPyDemoMng_cFv
 8005d1d0 00000024 8005d1d0 0 turnNextDemoNo__13daPyDemoMng_cFv
 8005d200 0000017c 8005d200 0 clearDemoNo__13daPyDemoMng_cFSc
-8005d380 00000428 8005d380 0 hash_96664B2E_14379949
+8005d380 00000428 8005d380 0 copyCourseOutList_to_DemoList__13daPyDemoMng_cFv
 8005d7b0 00000094 8005d7b0 0 setEnemyStageClearDemo__13daPyDemoMng_cFi
 8005d850 00000070 8005d850 0 __sinit_\d_a_player_demo_manager_cpp
 8005d8c0 0000001c 8005d8c0 0 __arraydtor$72504
