@@ -868,7 +868,7 @@
 80022170 00000068 80022170 0 continue_star_check__15daEnBlockMain_cFPiSc
 800221e0 00000008 800221e0 0 isStar__10daPlBase_cCFv
 800221f0 00000060 800221f0 0 player_bigmario_check__15daEnBlockMain_cFSc
-80022250 00000188 80022250 0 hash_0F7E075D_C0252AE4
+80022250 00000188 80022250 0 multi_player_itemno_set__15daEnBlockMain_cFUl
 800223e0 00000018 800223e0 0 propeller_kinoko_check__15daEnBlockMain_cFiSc
 80022400 00000030 80022400 0 playernumber_set__15daEnBlockMain_cFv
 80022430 000000d0 80022430 0 YoshiEggCreateCheck__15daEnBlockMain_cFi
