@@ -27124,7 +27124,7 @@
 8042eca8 00000004 8042eca8 0 m_rootUniqueID__7fBase_c
 8042ecb0 00000004 8042ecb0 0 m_nowLoopProc__10fManager_c
 8042ecb8 00000004 8042ecb8 0 m_UnionObjectBuffer__Q24mDvd16UncompressInfo_c
-8042ecbc 00000004 8042ecbc 0 hash_AAF52A42_857517BE
+8042ecbc 00000004 8042ecbc 0 @LOCAL@initAutoStreamDecompForLZ__4mDvdFv@s_UncompressInfoTable
 8042ecc0 00000001 8042ecc0 0 l_DefaultDirection__4mDvd
 8042ecc4 00000004 8042ecc4 0 l_StreamReadBufferSize__4mDvd
 8042ecc8 00000005 8042ecc8 0 @10481
