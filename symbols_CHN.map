@@ -8868,7 +8868,7 @@
 8015cfa0 00000030 8015cfa0 0 myDylinkInitPhase_3a__22@unnamed@d_s_boot_cpp@FPv
 8015cfd0 00000030 8015cfd0 0 myDylinkInitPhase_3b__22@unnamed@d_s_boot_cpp@FPv
 8015d000 00000048 8015d000 0 myCreate_linkWaitProc__FPv
-8015d050 00000044 8015d050 0 hash_EE3E2974_17BB32AB
+8015d050 00000044 8015d050 0 myCreate_LogoScreenManagerCreateProc__FPv
 8015d0a0 00000028 8015d0a0 0 myCreate_LogoScreen__FPv
 8015d0d0 00000044 8015d0d0 0 hash_5013987A_4A9A0DA5
 8015d120 00000018 8015d120 0 myCreate_AntiAddictionScreen__FPv
@@ -8889,11 +8889,11 @@
 8015d460 00000040 8015d460 0 myReadArc_WipeDokan__FPv
 8015d4a0 00000040 8015d4a0 0 myReadArc_WipeMario__FPv
 8015d4e0 00000040 8015d4e0 0 myReadArc_WipeCircle__FPv
-8015d520 0000005c 8015d520 0 hash_00B25B93_846BD44C
+8015d520 0000005c 8015d520 0 myCreate_ManagerCreateProc__FPv
 8015d580 00000014 8015d580 0 myReadArc_ExtensionMng__FPv
 8015d5a0 00000044 8015d5a0 0 myReadArc_MakeControllerInformation__FPv
 8015d5f0 00000018 8015d5f0 0 myReadArc_ReadControllerInformationLayout__FPv
-8015d610 00000030 8015d610 0 hash_AC1E3515_ED983FCA
+8015d610 00000030 8015d610 0 myReadArc_ManagerCreateProc__FPv
 8015d640 000000e4 8015d640 0 __ct__9dScBoot_cFv
 8015d730 00000040 8015d730 0 __dt__21sFState_c<9dScBoot_c>Fv
 8015d770 00000040 8015d770 0 __dt__24sFStateFct_c<9dScBoot_c>Fv
