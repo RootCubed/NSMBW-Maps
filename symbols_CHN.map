@@ -8870,9 +8870,9 @@
 8015d000 00000048 8015d000 0 myCreate_linkWaitProc__FPv
 8015d050 00000044 8015d050 0 myCreate_LogoScreenManagerCreateProc__FPv
 8015d0a0 00000028 8015d0a0 0 myCreate_LogoScreen__FPv
-8015d0d0 00000044 8015d0d0 0 hash_5013987A_4A9A0DA5
+8015d0d0 00000044 8015d0d0 0 myCreate_AntiAddictionScreenManagerCreateProc__FPv
 8015d120 00000018 8015d120 0 myCreate_AntiAddictionScreen__FPv
-8015d140 00000044 8015d140 0 hash_D4F96047_4F26A498
+8015d140 00000044 8015d140 0 myCreate_NvScreenManagerCreateProc__FPv
 8015d190 00000028 8015d190 0 myCreate_NvScreen__FPv
 8015d1c0 00000028 8015d1c0 0 myCreate_ExtensionMng__FPv
 8015d1f0 00000010 8015d1f0 0 addWarningForbid__17dWarningManager_cFv
