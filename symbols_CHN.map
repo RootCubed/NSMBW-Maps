@@ -2163,8 +2163,8 @@
 8004bb30 000001b8 8004bb30 0 slipPowerSet__10daPlBase_cFi
 8004bcf0 0000027c 8004bcf0 0 normalPowerSet__10daPlBase_cFv
 8004bf70 00000080 8004bf70 0 getPowerChangeType__10daPlBase_cFb
-8004bff0 00000150 8004bff0 0 hash_40536D1E_9E6F1C48
-8004c140 00000108 8004c140 0 hash_3A727B0E_E5009CD8
+8004bff0 00000150 8004bff0 0 getPlayerAccData__10daPlBase_cFR15PlayerAccData_s
+8004c140 00000108 8004c140 0 getPlayerTurnAccData__10daPlBase_cFR15PlayerTurnAcc_s
 8004c250 00000124 8004c250 0 icePowerChange__10daPlBase_cFi
 8004c380 00000140 8004c380 0 airPowerSet__10daPlBase_cFv
 8004c4c0 00000014 8004c4c0 0 powerSet__10daPlBase_cFv
