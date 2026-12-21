@@ -6549,7 +6549,7 @@
 800f6700 0000001c 800f6700 0 __arraydtor$54234
 800f6720 0000004c 800f6720 0 __ct__14dWmDemoActor_cFv
 800f6770 00000088 800f6770 0 searchDemoActorAll__14dWmDemoActor_cFP10dWmActor_cPP14dWmDemoActor_c
-800f6800 00000014 800f6800 0 hash_98925D36_31112E55
+800f6800 00000014 800f6800 0 demoExecute__14dWmDemoActor_cFQ27dWmDemo5Cut_eb
 800f6820 0000000c 800f6820 0 setCutEnd__14dWmDemoActor_cFv
 800f6830 0000002c 800f6830 0 isStaff__14dWmDemoActor_cFv
 800f6860 00000018 800f6860 0 InitJumpParam__14dWmDemoActor_cFRC7mVec3_cRC7mVec3_ciff
@@ -6573,7 +6573,7 @@
 800f7390 0000006c 800f7390 0 CrrPosSimple__14dWmDemoActor_cFif
 800f7400 00000018 800f7400 0 clearSpeedAll__14dWmDemoActor_cFv
 800f7420 00000084 800f7420 0 adjustHeightBase__14dWmDemoActor_cFRC7mVec3_cRC7mVec3_ci
-800f74b0 00000070 800f74b0 0 hash_0BBA0D02_E2DB304B
+800f74b0 00000070 800f74b0 0 isDemoCurrent__14dWmDemoActor_cFPCQ27dWmDemo5Cut_ei
 800f7520 0000000c 800f7520 0 clearCutEnd__14dWmDemoActor_cFv
 800f7530 00000008 800f7530 0 checkCutEnd__14dWmDemoActor_cFv
 800f7540 00000008 800f7540 0 GetActorType__14dWmDemoActor_cFv
@@ -6627,7 +6627,7 @@
 800f87b0 000000d4 800f87b0 0 getNextPointInfo__10dWmEnemy_cFv
 800f8890 000000bc 800f8890 0 getCurrentPointInfo__10dWmEnemy_cFv
 800f8950 00000040 800f8950 0 initShapeAngle__10dWmEnemy_cFv
-800f8990 0000028c 800f8990 0 hash_C9475735_6F10DD92
+800f8990 0000028c 800f8990 0 demoExecuteBase__10dWmEnemy_cFQ27dWmDemo5Cut_eb
 800f8c20 00000080 800f8c20 0 initDemoAnger__10dWmEnemy_cFv
 800f8ca0 000000a0 800f8ca0 0 procDemoAnger__10dWmEnemy_cFv
 800f8d40 00000004 800f8d40 0 initDemoLose__10dWmEnemy_cFv
