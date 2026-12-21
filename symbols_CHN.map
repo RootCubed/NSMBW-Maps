@@ -16383,7 +16383,7 @@
 802f2760 00000004 802f2760 0 __destroy_global_chain_reference
 802f2764 00000004 802f2764 0 __fini_cpp_exceptions_reference
 802f2768 00000004 802f2768 0 _dtors$99
-802f2780 00000010 802f2780 0 hash_7B62A2B5_BF934B6C
+802f2780 00000010 802f2780 0 scTypeBaseTable__9daPyLabel
 802f2790 0000005c 802f2790 0 @LOCAL@createLayout__20dCourseSelectGuide_cFv@ANIME_INDEX_TBL@1
 802f27ec 0000000c 802f27ec 0 @LOCAL@createLayout__20dCourseSelectGuide_cFv@MESSAGE_DATA_TBL@5
 802f27f8 00000010 802f27f8 0 @LOCAL@WaKuPosSet__20dCourseSelectGuide_cFv@PPANE_IDX_TBL
@@ -16520,7 +16520,7 @@
 802f3b58 00000030 802f3b58 0 scStoopOffset
 802f3b88 00000060 802f3b88 0 scYoshiOffset
 802f3be8 00000030 802f3be8 0 scCloudOffset
-802f3c18 00000010 802f3c18 0 hash_7B62A2B5_BF934B6C
+802f3c18 00000010 802f3c18 0 scTypeBaseTable__9daPyLabel
 802f3c28 00000150 802f3c28 0 l_start_pos_ofs
 802f3d78 00000010 802f3d78 0 @LOCAL@createCourseInit__9daPyMng_cFv@scStaffCreditOffsetX@0
 802f3d88 00000010 802f3d88 0 @LOCAL@createCourseInit__9daPyMng_cFv@scStaffCreditOffsetY@1
@@ -16669,7 +16669,7 @@
 802f5bc0 00000010 802f5bc0 0 @LOCAL@getAimMotionShareScale__11dMarioMdl_cFv@scLuigiHipScale@1
 802f5bd0 00000010 802f5bd0 0 @LOCAL@getAimMotionShareScale__11dMarioMdl_cFv@scLuigiOrgHipScale@2
 802f5be0 00000010 802f5be0 0 @LOCAL@getAimMotionShareScale__11dMarioMdl_cFv@scLuigiHangCliffScale@3
-802f5bf0 00000010 802f5bf0 0 hash_7B62A2B5_BF934B6C
+802f5bf0 00000010 802f5bf0 0 scTypeBaseTable__9daPyLabel
 802f5c00 0000000c 802f5c00 0 hash_8DF8D91A_835D839B
 802f5c10 00000010 802f5c10 0 sc_TEMP_BANNER_FILE__27@unnamed@d_nand_thread_cpp@
 802f5c20 0000000b 802f5c20 0 sc_BANNER_FILE__27@unnamed@d_nand_thread_cpp@
@@ -16876,7 +16876,7 @@
 802fa440 0000000c 802fa440 0 @LOCAL@ccCallBack__9daYoshi_cFP5dCc_cP5dCc_c@sCcRevRate
 802fa450 00000010 802fa450 0 @78178
 802fa460 00000010 802fa460 0 @78486
-802fa470 00000010 802fa470 0 hash_7B62A2B5_BF934B6C
+802fa470 00000010 802fa470 0 scTypeBaseTable__9daPyLabel
 802fa480 00000010 802fa480 0 @LOCAL@RestDispSetup__14dGameDisplay_cFv@P_PANE_TBL
 802fa490 00000010 802fa490 0 @LOCAL@createLayout__14dGameDisplay_cFv@MESSAGE_DATA_TBL@6
 802fa4a0 00000020 802fa4a0 0 @LOCAL@GrayColorSet__14dGameDisplay_cFi@TPANE_IDX_TBL@0
