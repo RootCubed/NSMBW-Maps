@@ -6778,7 +6778,7 @@
 800fd7f0 00000064 800fd7f0 0 IsKinopioHelpCourse__6dWmLibFQ25dSave7World_eQ25dSave8Course_e
 800fd860 0000000c 800fd860 0 IsKinopioInChukan__6dWmLibFv
 800fd870 0000006c 800fd870 0 RestoreKinopioHelpGameInfo__6dWmLibFv
-800fd8e0 00000010 800fd8e0 0 hash_EE9D55BD_ECFDD8CF
+800fd8e0 00000010 800fd8e0 0 convertProductCourse__6dWmLibFQ25dSave7World_eQ25dSave8Course_eRUcRUc
 800fd8f0 0000004c 800fd8f0 0 getSpecialWorldMessageId__6dWmLibFi
 800fd940 00000070 800fd940 0 getWorldBossProfID__6dWmLibFi
 800fd9b0 000000e4 800fd9b0 0 savePlayerPosInfo__6dWmLibFv
