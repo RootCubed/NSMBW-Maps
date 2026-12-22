@@ -6731,7 +6731,7 @@
 800fbfb0 00000104 800fbfb0 0 findShortMaterial__6dWmLibFPCciPc
 800fc0c0 0000008c 800fc0c0 0 isMaterialAnimPlayEnd__6dWmLibFPCcci
 800fc150 0000004c 800fc150 0 checkIsAllPlayerWaitDemo__6dWmLibFv
-800fc1a0 0000034c 800fc1a0 0 hash_B2236CBA_5A0EE8E7
+800fc1a0 0000034c 800fc1a0 0 procCourseGoal__6dWmLibFbbUcUc
 800fc4f0 00000070 800fc4f0 0 procCourseGameOver__6dWmLibFb
 800fc560 0000003c 800fc560 0 procRestoreAllKinokoHouse__6dWmLibFv
 800fc5a0 0000007c 800fc5a0 0 isKinopioHouseUsed__6dWmLibFv
