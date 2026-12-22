@@ -6750,7 +6750,7 @@
 800fcb50 00000070 800fcb50 0 getMaxCollectionCoinNum__6dWmLibFi
 800fcbc0 00000070 800fcbc0 0 isCollectionCoinPerfect__6dWmLibFi
 800fcc30 00000004 800fcc30 0 isSpecialWorldCourseOpen__6dWmLibFi
-800fcc40 0000006c 800fcc40 0 hash_67FB4F4F_CB51A7F4
+800fcc40 0000006c 800fcc40 0 calcBlowOffTargetPos__6dWmLibFRC7mVec3_cQ212dWmConnect_c9DirType_ef
 800fccb0 00000068 800fccb0 0 getModelNodePos__6dWmLibFPCQ23m3d6bmdl_cPCc
 800fcd20 00000058 800fcd20 0 getModelNodePos__6dWmLibFPCQ23m3d6bmdl_ci
 800fcd80 00000228 800fcd80 0 calcPlayerCollision__6dWmLibFP7mVec3_cff
