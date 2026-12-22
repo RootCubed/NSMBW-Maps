@@ -6757,7 +6757,7 @@
 800fcfb0 00000014 800fcfb0 0 IsAntlionWorld__6dWmLibFv
 800fcfd0 00000014 800fcfd0 0 IsKillerWorld__6dWmLibFv
 800fcff0 00000014 800fcff0 0 IsBubbleWorld__6dWmLibFv
-800fd010 000000e4 800fd010 0 hash_A98DB8A2_A99C59F0
+800fd010 000000e4 800fd010 0 checkModeAfterItem__6dWmLibFQ25dSave10ItemKind_eQ29daPyLabel6Mode_eRb
 800fd100 00000024 800fd100 0 GetLastCourse__6dWmLibFQ25dSave7World_e
 800fd130 00000048 800fd130 0 IsWorldClear__6dWmLibFQ25dSave7World_e
 800fd180 0000002c 800fd180 0 IsSingleEntry__6dWmLibFv
