@@ -5154,7 +5154,7 @@
 800c17f0 00000014 800c17f0 0 getStateID__91sStateStateMgr_c<10dLineMng_c,12sFStateMgr_c,20sStateMethodUsr_FI_c,20sStateMethodUsr_FI_c>CFv
 800c1810 00000018 800c1810 0 SetBaseSpeed__10dLineMng_cFf
 800c1830 00000024 800c1830 0 acm_angle__10dLineMng_cCFv
-800c1860 0000001c 800c1860 0 hash_993CE68C_3BF3A98B
+800c1860 0000001c 800c1860 0 set_term_ck_pos__10dLineMng_cFPC7mVec2_cUi
 800c1880 00000178 800c1880 0 start_line_move__10dLineMng_cFv
 800c1a00 00000038 800c1a00 0 is_unit_circle2x2__10dLineMng_cFUl
 800c1a40 00000038 800c1a40 0 is_unit_circle4x4__10dLineMng_cFUl
