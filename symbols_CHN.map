@@ -16648,8 +16648,8 @@
 802f57b0 00000018 802f57b0 0 @65390
 802f57c8 00000018 802f57c8 0 @LOCAL@startGame__7dInfo_cFRCQ27dInfo_c15StartGameInfo_s@c_courseNo
 802f57e0 00000010 802f57e0 0 smc_NODE_NAME__7dKADr_c
-802f57f0 0000000c 802f57f0 0 hash_DE39B391_C76EE971
-802f5800 0000000c 802f5800 0 hash_DA874DAA_6F3EF20C
+802f57f0 0000000c 802f57f0 0 smc_buffer_optiondt__22dKinokoKasaColorDraw_c
+802f5800 0000000c 802f5800 0 smc_buffer_optiondt__17dKinokoKasaDraw_c
 802f5810 00000010 802f5810 0 @LOCAL@createMdl__15dKinokoliftDr_cFP12mAllocator_cffUs@sc_data
 802f5820 00000038 802f5820 0 scArcDt
 802f5858 00000010 802f5858 0 @LOCAL@getAimMotionShareScale__13dKinopioMdl_cFv@scKinopioHipScale
