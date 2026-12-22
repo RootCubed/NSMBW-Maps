@@ -6870,7 +6870,7 @@
 80100610 00000034 80100610 0 setFunbariRate__11dYoshiMdl_cFf
 80100650 00000008 80100650 0 getFaceJointIdx__11dYoshiMdl_cCFv
 80100660 000000d8 80100660 0 clearHasSeenDemoWithoutCurrentCourse__24daCastleKokoopaDemo1st_cFv
-80100740 0000003c 80100740 0 hash_7C67545C_500FCB9B
+80100740 0000003c 80100740 0 isShortDemo__24daCastleKokoopaDemo1st_cFl
 80100780 00000028 80100780 0 clearHasSeenDemoForJrC_WithoutCurrentCourse__19daBossKoopaJrDemo_cFv
 801007b0 00000008 801007b0 0 lingcod_getIniState
 801007c0 00000008 801007c0 0 lingcod_getIniKeyValue
