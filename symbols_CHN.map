@@ -3825,7 +3825,7 @@
 80094770 00000024 80094770 0 SetKazanHahenFallSmokeEffect__15EffectManager_cFP7mVec3_c
 800947a0 00000024 800947a0 0 SetKazanRockFallSmokeEffect__15EffectManager_cFP7mVec3_c
 800947d0 00000024 800947d0 0 SetKazanBigRockFallSmokeEffect__15EffectManager_cFP7mVec3_c
-80094800 00000288 80094800 0 hash_C4C97DD3_F37D0DF6
+80094800 00000288 80094800 0 calcProjMtxOrtho3D__15EffectManager_cFPQ34nw4r2ef8DrawInfo
 80094a90 00000058 80094a90 0 __dt__19dEffectGroupManagerFv
 80094af0 0000048c 80094af0 0 __sinit_\d_effectmanager_cpp
 80094f80 00000058 80094f80 0 __dt__Q23mEf12oneEmitter_cFv
