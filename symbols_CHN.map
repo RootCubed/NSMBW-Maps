@@ -2662,7 +2662,7 @@
 8005ef90 00000050 8005ef90 0 getPlayerCreateAction__9daPyMng_cFv
 8005efe0 00000064 8005efe0 0 create__9daPyMng_cFiP7mVec3_ciUc
 8005f050 00000580 8005f050 0 createCourseInit__9daPyMng_cFv
-8005f5d0 0000009c 8005f5d0 0 hash_FADADB78_A7194865
+8005f5d0 0000009c 8005f5d0 0 createPlayerBlockJump__9daPyMng_cFR7mVec3_cQ29daPyLabel6Mode_eb
 8005f670 00000050 8005f670 0 entryItemKinopio__9daPyMng_cFQ29daPyLabel6Mode_ei
 8005f6c0 00000280 8005f6c0 0 update__9daPyMng_cFv
 8005f940 0000001c 8005f940 0 onStopTimerInfo__9daPyMng_cFSc
