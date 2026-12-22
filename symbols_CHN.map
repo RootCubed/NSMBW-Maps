@@ -2764,7 +2764,7 @@
 80062590 000000c4 80062590 0 rotation_move__15daRotObjsBase_cFPC8dActor_c
 80062660 0000007c 80062660 0 setParentInfo__15daRotObjsBase_cFUi
 800626e0 00000054 800626e0 0 rotation_move__15daRotObjsBase_cFv
-80062740 00000010 80062740 0 hash_A0098770_C9E8E12A
+80062740 00000010 80062740 0 obj_bg_init__15daRotObjsBase_cFP9dBg_ctr_cP9dBg_ctr_cPCQ215daRotObjsBase_c13obj_bg_data_t
 80062750 0000008c 80062750 0 create__15daRotObjsBase_cFv
 800627e0 000000a4 800627e0 0 execute__15daRotObjsBase_cFv
 80062890 0000004c 80062890 0 preDraw__15daRotObjsBase_cFv
