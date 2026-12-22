@@ -6773,9 +6773,9 @@
 800fd560 00000004 800fd560 0 IsKinopioLifeUpdatable__6dWmLibFv
 800fd570 0000000c 800fd570 0 ClearKinopioChukan__6dWmLibFv
 800fd580 0000009c 800fd580 0 IsKinopioEnd__6dWmLibFQ25dSave7World_e
-800fd620 000000c8 800fd620 0 hash_3C8849BC_D3859B0C
-800fd6f0 000000f4 800fd6f0 0 hash_65B73A17_7E2889B1
-800fd7f0 00000064 800fd7f0 0 hash_199A3DDF_9B731D8D
+800fd620 000000c8 800fd620 0 CountKinopioHelpCourseNum__6dWmLibFQ25dSave7World_e
+800fd6f0 000000f4 800fd6f0 0 GetKinopioHelpCourseNo__6dWmLibFQ25dSave7World_ei
+800fd7f0 00000064 800fd7f0 0 IsKinopioHelpCourse__6dWmLibFQ25dSave7World_eQ25dSave8Course_e
 800fd860 0000000c 800fd860 0 IsKinopioInChukan__6dWmLibFv
 800fd870 0000006c 800fd870 0 RestoreKinopioHelpGameInfo__6dWmLibFv
 800fd8e0 00000010 800fd8e0 0 hash_EE9D55BD_ECFDD8CF
