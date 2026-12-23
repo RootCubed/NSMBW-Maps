@@ -6032,8 +6032,8 @@
 800def40 00000120 800def40 0 cleanup__Q26dRes_c6info_cFv
 800df060 000000c4 800df060 0 set__Q26dRes_c6info_cFPCcPCcUcPQ23EGG4Heap
 800df130 00000138 800df130 0 setRes__Q26dRes_c6info_cFPQ26dRes_c10callback_c
-800df270 0000012c 800df270 0 hash_F7E0AFAA_983B7A58
-800df3a0 00000004 800df3a0 0 hash_E359F4D4_808B9132
+800df270 0000012c 800df270 0 callback__22SearchInsideCallback_cFPvUlPC11ARCDirEntryPCc
+800df3a0 00000004 800df3a0 0 staticCallback__22SearchInsideCallback_cFPvPvUlPC11ARCDirEntryPCc
 800df3b0 0000022c 800df3b0 0 loadRes__Q26dRes_c6info_cFPQ26dRes_c10callback_c
 800df5e0 00000014 800df5e0 0 __ct__6dRes_cFv
 800df600 00000074 800df600 0 __dt__6dRes_cFv
