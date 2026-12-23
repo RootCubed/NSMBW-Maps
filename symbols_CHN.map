@@ -5873,7 +5873,7 @@
 800db1c0 00000054 800db1c0 0 release__11dRide_ctr_cFv
 800db220 00000004 800db220 0 calc__11dRide_ctr_cFv
 800db230 000001d8 800db230 0 revisePos__11dRide_ctr_cFv
-800db410 00000004 800db410 0 hash_2641D71D_33C81A87
+800db410 00000004 800db410 0 draw__11dRide_ctr_cFP6mColorfUc
 800db420 00000044 800db420 0 __ct__11dRideRoll_cFv
 800db470 00000088 800db470 0 set__11dRideRoll_cFP8dActor_cfffffsUcP7mVec3_c
 800db500 00000098 800db500 0 set__11dRideRoll_cFP8dActor_c7mVec2_cfffsUcP7mVec3_c
@@ -5891,7 +5891,7 @@
 800dbac0 0000002c 800dbac0 0 setInfo__13dRideCircle_cFfffffi
 800dbaf0 000001cc 800dbaf0 0 calc__13dRideCircle_cFv
 800dbcc0 00000220 800dbcc0 0 revisePos__13dRideCircle_cFv
-800dbee0 00000004 800dbee0 0 hash_3FA75997_8F32154F
+800dbee0 00000004 800dbee0 0 draw__13dRideCircle_cFP6mColorfUc
 800dbef0 00000058 800dbef0 0 __dt__13dRide2Point_cFv
 800dbf50 00000058 800dbf50 0 __dt__13dRideCircle_cFv
 800dbfb0 00000048 800dbfb0 0 dispOn__Q217dRemoLineLiftFuki11fukidashi_cFi
