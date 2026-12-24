@@ -5035,7 +5035,7 @@
 800bbe70 00000034 800bbe70 0 SetWorldMapEnemy__7dInfo_cFiiRCQ27dInfo_c7enemy_s
 800bbeb0 00000018 800bbeb0 0 GetWorldMapEnemy__7dInfo_cFii
 800bbed0 0000001c 800bbed0 0 SetMapEnemyInfo__7dInfo_cFiiii
-800bbef0 00000018 800bbef0 0 hash_0A406FBE_915302B4
+800bbef0 00000018 800bbef0 0 SetMapEnemyWalkDir__7dInfo_cFiiQ211dWmEnPath_c9PathDir_e
 800bbf10 00000034 800bbf10 0 GetMapEnemyInfo__7dInfo_cFiiRQ27dInfo_c7enemy_s
 800bbf50 00000010 800bbf50 0 SetIbaraNow__7dInfo_cFiQ27dInfo_c11IbaraMode_e
 800bbf60 00000010 800bbf60 0 SetIbaraOld__7dInfo_cFiQ27dInfo_c11IbaraMode_e
