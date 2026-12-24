@@ -3413,7 +3413,7 @@
 80080f00 00000018 80080f00 0 CheckRevUpperSpeed__9dBg_ctr_cFP8dActor_cP8dActor_c
 80080f20 00000018 80080f20 0 CheckRevUnderSpeed__9dBg_ctr_cFP8dActor_cP8dActor_c
 80080f40 00000040 80080f40 0 CheckRevSideSpeed__9dBg_ctr_cFP8dActor_cP8dActor_cUc
-80080f80 000001e4 80080f80 0 hash_4438F05E_9E804032
+80080f80 000001e4 80080f80 0 isCheckEnableBcPoint__9dBg_ctr_cFP5dBc_cUlUc
 80081170 00000034 80081170 0 checkRevisionState__9dBg_ctr_cFUl
 800811b0 0000028c 800811b0 0 __ct__11dBgGlobal_cFv
 80081440 000000f0 80081440 0 __dt__11dBgGlobal_cFv
