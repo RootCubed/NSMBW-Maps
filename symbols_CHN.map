@@ -16489,7 +16489,7 @@
 802f3578 0000000c 802f3578 0 @LOCAL@setTurnSmokeEffect__10daPlBase_cFv@sc_turnSmokeScale@1
 802f3584 0000000c 802f3584 0 @LOCAL@setRunFootEffect__10daPlBase_cFv@sc_runFootScale@0
 802f3590 0000001c 802f3590 0 @LOCAL@setSoundPlyMode__10daPlBase_cFv@scPlayerSound
-802f35b0 00000010 802f35b0 0 hash_EC2F75F1_1F0C11CF
+802f35b0 00000010 802f35b0 0 @LOCAL@getWaterDokanCenterOffset__10daPlBase_cFf@scWaterDokanCenterOfsY
 802f35c0 00000010 802f35c0 0 @LOCAL@initDemoInDokanUD__10daPlBase_cFUc@scDokanInNormalOfsY
 802f35d0 00000010 802f35d0 0 @LOCAL@initDemoInDokanUD__10daPlBase_cFUc@scDokanInSuperOfsY@0
 802f35e0 0000000c 802f35e0 0 @LOCAL@initDemoInDokanLR__10daPlBase_cFUc@l_dokanOffset
