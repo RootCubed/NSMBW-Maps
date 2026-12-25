@@ -5387,7 +5387,7 @@
 800cb4d0 00000054 800cb4d0 0 draw__8spline_cFbfb
 800cb530 00000004 800cb530 0 debugDraw__8spline_cFv
 800cb540 000001f8 800cb540 0 calc__8spline_cFv
-800cb740 0000003c 800cb740 0 hash_7EAE646B_12CFC1E1
+800cb740 0000003c 800cb740 0 getRndValue<f>__4cLibFff_f
 800cb780 0000001c 800cb780 0 __ct__7dMask_cFv
 800cb7a0 00000118 800cb7a0 0 create__7dMask_cFP12mAllocator_cP7shape_cQ27dMask_c10MaskType_eQ25dMask9TexName_e
 800cb8c0 00000018 800cb8c0 0 execute__7dMask_cFv
