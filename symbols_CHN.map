@@ -2981,7 +2981,7 @@
 80068280 000000ac 80068280 0 setMapActorCreate_next__17dActorCreateMng_cFv
 80068330 00000040 80068330 0 MapActorInital_set__17dActorCreateMng_cFv
 80068370 00000060 80068370 0 MapActorInital_next__17dActorCreateMng_cFv
-800683d0 00000054 800683d0 0 hash_35ADAAA0_B52B635E
+800683d0 00000054 800683d0 0 CouseInGoAheadCheck__17dActorCreateMng_cFP14ActorInitDat_s
 80068430 00000018 80068430 0 hash_E8F9A8B8_172E2CFB
 80068450 00000010 80068450 0 GroupIdCheck__17dActorCreateMng_cFUl
 80068460 00000300 80068460 0 ActorCreateInitCheck__17dActorCreateMng_cFP14ActorInitDat_sPUsPUcUlUc
@@ -4392,7 +4392,7 @@
 800a6a70 00000008 800a6a70 0 isQuakeDamage__16dEnJrClownBase_cFv
 800a6a80 00000008 800a6a80 0 getAddVerticalSearchSpan__16dEnJrClownBase_cCFv
 800a6a90 00000008 800a6a90 0 getAddVerticalForce__16dEnJrClownBase_cCFv
-800a6aa0 00000008 800a6aa0 0 hash_B294896E_85F398AC
+800a6aa0 00000008 800a6aa0 0 getShaftJntIdx__16dEnJrClownBase_cFv
 800a6ab0 00000010 800a6ab0 0 setBrokenB_Visibility__16dEnJrClownBase_cFb
 800a6ac0 00000010 800a6ac0 0 setBrokenA_Visibility__16dEnJrClownBase_cFb
 800a6ad0 00000008 800a6ad0 0 getClownType__16dEnJrClownBase_cFv
