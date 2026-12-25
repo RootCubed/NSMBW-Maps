@@ -16819,7 +16819,7 @@
 802f98b0 0000003c 802f98b0 0 l_CaveMaskInfo
 802f98ec 00000064 802f98ec 0 l_DarkMaskInfo
 802f9950 0000000c 802f9950 0 hash_2637F04C_FA03856C
-802f995c 00000014 802f995c 0 hash_38CAB475_959263DA
+802f995c 00000014 802f995c 0 @LOCAL@setJumpCommonBase__7dAcPy_cFv@scMameKuriJumpRate
 802f9970 0000000c 802f9970 0 @LOCAL@setSpinJumpEffectSub__7dAcPy_cFi@scSpinJumpEffectScale
 802f997c 0000000c 802f997c 0 @LOCAL@setSpinJumpEffectSub__7dAcPy_cFi@scSpinJumpEffectScale_K@0
 802f9988 00000018 802f9988 0 @LOCAL@setWaitActionAnm__7dAcPy_cFQ210daPlBase_c10AnmBlend_e@scSakaCheckOffset
