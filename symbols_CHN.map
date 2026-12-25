@@ -7579,7 +7579,7 @@
 8011a4a0 00000034 8011a4a0 0 GetScreenCenterPos__9daFarBG_cFv
 8011a4e0 00000060 8011a4e0 0 createKazanEffect__Q29daFarBG_c9mdlData_tF7mVec3_ci
 8011a540 00000050 8011a540 0 updateKazanEffect__Q29daFarBG_c9mdlData_tF7mVec3_ci
-8011a590 00000010 8011a590 0 hash_352F1BE9_16E42FA3
+8011a590 00000010 8011a590 0 GetModelNodePos__9daFarBG_cFRQ23m3d5mdl_clR7mVec3_c
 8011a5a0 00000260 8011a5a0 0 effectExecute__9daFarBG_cFv
 8011a800 000007a8 8011a800 0 CalcBasePosAndMtx__9daFarBG_cFv
 8011afb0 000004b0 8011afb0 0 ReserveModel__9daFarBG_cFv
