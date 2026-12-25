@@ -16670,7 +16670,7 @@
 802f5bd0 00000010 802f5bd0 0 @LOCAL@getAimMotionShareScale__11dMarioMdl_cFv@scLuigiOrgHipScale@2
 802f5be0 00000010 802f5be0 0 @LOCAL@getAimMotionShareScale__11dMarioMdl_cFv@scLuigiHangCliffScale@3
 802f5bf0 00000010 802f5bf0 0 scTypeBaseTable__9daPyLabel
-802f5c00 0000000c 802f5c00 0 hash_8DF8D91A_835D839B
+802f5c00 0000000c 802f5c00 0 @LOCAL@setCollectionCoin__11dMultiMng_cFv@COLLECTION_COIN_BIT_DATA_TBL
 802f5c10 00000010 802f5c10 0 sc_TEMP_BANNER_FILE__27@unnamed@d_nand_thread_cpp@
 802f5c20 0000000b 802f5c20 0 sc_BANNER_FILE__27@unnamed@d_nand_thread_cpp@
 802f5c2c 0000000c 802f5c2c 0 sc_GAME_FILE__27@unnamed@d_nand_thread_cpp@
