@@ -16484,7 +16484,7 @@
 802f34cc 0000003c 802f34cc 0 l_sakaSlipOffSpeed__29@unnamed@d_a_player_base_cpp@
 802f3508 0000000c 802f3508 0 @LOCAL@setHipAttackDropEffect__10daPlBase_cFv@sc_dropEffectScale
 802f3518 00000048 802f3518 0 @LOCAL@executeState_AnimePlay__10daPlBase_cFv@scDemoAnmFunc
-802f3560 0000000c 802f3560 0 hash_DFCE6CDD_7B43B0FD
+802f3560 0000000c 802f3560 0 @LOCAL@slipPowerSet__10daPlBase_cFi@scSakaAcceleKeyRate
 802f356c 0000000c 802f356c 0 @LOCAL@setSlipOnWaterEffect__10daPlBase_cFPQ23mEf13levelEffect_c@sc_runFootScale
 802f3578 0000000c 802f3578 0 @LOCAL@setTurnSmokeEffect__10daPlBase_cFv@sc_turnSmokeScale@1
 802f3584 0000000c 802f3584 0 @LOCAL@setRunFootEffect__10daPlBase_cFv@sc_runFootScale@0
