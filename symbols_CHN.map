@@ -27714,8 +27714,8 @@
 8042f9fc 00000004 8042f9fc 0 m_instance__9daWmMap_c
 8042fa00 00000001 8042fa00 0 @GUARD@m_member__28mADJValue_c<13daWmMap_HIO_c>
 8042fa08 00000004 8042fa08 0 c_StartPointKinokoHouseID__6dWmLib
-8042fa0c 00000001 8042fa0c 0 hash_17ED3314_8C77F1D1
-8042fa0d 00000001 8042fa0d 0 hash_D53A1615_8C77F1D0
+8042fa0c 00000001 8042fa0c 0 ms_IsComplete5__14daWmDirector_c
+8042fa0d 00000001 8042fa0d 0 ms_IsComplete4__14daWmDirector_c
 8042fa0e 00000002 8042fa0e 0 ms_StarVar__12daWmPlayer_c
 8042fa10 00000004 8042fa10 0 ms_instance__12daWmPlayer_c
 8042fa14 00000001 8042fa14 0 @GUARD@m_member__31mADJValue_c<16daWmPlayer_HIO_c>
