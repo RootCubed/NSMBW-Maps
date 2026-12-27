@@ -16833,7 +16833,7 @@
 802f9a34 0000000c 802f9a34 0 @LOCAL@executeState_DemoCannonWarp__7dAcPy_cFv@sc_slipEffectScale
 802f9a40 0000001c 802f9a40 0 @LOCAL@change_reverse_scale_set__7dAcPy_cFv@scChangeScaleRate@3
 802f9a60 000000a0 802f9a60 0 @LOCAL@change_reverse_scale_set__7dAcPy_cFv@scChangeScaleData@4
-802f9b00 0000000c 802f9b00 0 hash_355853F0_EADE13ED
+802f9b00 0000000c 802f9b00 0 @LOCAL@initChangeNormal__7dAcPy_cFv@l_monkeyChangeOffset
 802f9b0c 00000024 802f9b0c 0 @LOCAL@initChangeNormal__7dAcPy_cFv@l_change_type_data@0
 802f9b30 0000000c 802f9b30 0 scCarryBcAddY__24@unnamed@d_a_player_cpp@
 802f9b40 00000010 802f9b40 0 l_cc_data_mame
