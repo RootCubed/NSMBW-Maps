@@ -16533,7 +16533,7 @@
 802f3e08 00000020 802f3e08 0 @LOCAL@allEnemyDeath__11dActorMng_cFi@l_enemy_add_score_dt@0
 802f3e28 0000000c 802f3e28 0 l_GoAheadEnemy__17dActorCreateMng_c
 802f3e38 00000010 802f3e38 0 @LOCAL@search__12dAttention_cF7mVec3_c@scMaxAttentionDist@2
-802f3e48 00000010 802f3e48 0 hash_5D43D80B_8E6FB145
+802f3e48 00000010 802f3e48 0 @LOCAL@getRemotePlayer__6dAudioFi@a_remotePlayer
 802f3e58 00000024 802f3e58 0 @LOCAL@cvtSndScene__6dAudioFUsUl@c_worldScene
 802f3e80 00000010 802f3e80 0 @LOCAL@cvtSndScene__6dAudioFUsUl@c_movieScene@0
 802f3e90 00000098 802f3e90 0 l_saka_data
