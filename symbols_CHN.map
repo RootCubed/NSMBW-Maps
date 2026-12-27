@@ -16589,7 +16589,7 @@
 802f4b70 00000018 802f4b70 0 @LOCAL@CreateModel__14dCaptureCoin_cFP12mAllocator_c@l_resName
 802f4b88 0000000c 802f4b88 0 @LOCAL@reset__5dCc_cFv@hitCheckFuncTbl
 802f4b98 00000038 802f4b98 0 @LOCAL@loadCourseData__9dCdFile_cFi@c_data_size
-802f4bd0 00000028 802f4bd0 0 hash_3B848EF3_3B848EF3
+802f4bd0 00000028 802f4bd0 0 l_big_hahen_bufferoption
 802f4bf8 000000a0 802f4bf8 0 l_MoveData_normal_1
 802f4c98 000000a0 802f4c98 0 l_MoveData_normal_2
 802f4d38 000000a0 802f4d38 0 l_MoveData_large_1
