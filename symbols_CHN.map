@@ -4885,7 +4885,7 @@
 800b5dc0 0000000c 800b5dc0 0 getAccVerticalAngleX__14dGameKeyCore_cFv
 800b5dd0 000005b0 800b5dd0 0 read__14dGameKeyCore_cFv
 800b6380 00000118 800b6380 0 setConfigKey__14dGameKeyCore_cFUl
-800b64a0 000000a4 800b64a0 0 hash_1E9FEF72_132831B2
+800b64a0 000000a4 800b64a0 0 calc_sensor_angleXZ__14dGameKeyCore_cFv
 800b6550 00000148 800b6550 0 setShakeY__14dGameKeyCore_cFv
 800b66a0 000000b0 800b66a0 0 triggerAnyMenu__14dGameKeyCore_cFUl
 800b6750 00000010 800b6750 0 __ct__8dGraph_cFv
