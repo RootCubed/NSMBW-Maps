@@ -4804,8 +4804,8 @@
 800b3990 00000024 800b3990 0 offFuKiDaShiFlag__8dGameComFii
 800b39c0 000000e4 800b39c0 0 getLytTo2DEff__8dGameComFR7mVec3_cb
 800b3ab0 000000a4 800b3ab0 0 getSensorAngleY__8dGameComFsUsf
-800b3b60 0000003c 800b3b60 0 hash_D439590F_B380FBB3
-800b3ba0 0000005c 800b3ba0 0 hash_5B65588F_EE3EDA18
+800b3b60 0000003c 800b3b60 0 sensor_horizonToS16_ch__8dGameComFQ24mPad4CH_eff
+800b3ba0 0000005c 800b3ba0 0 sensor_horizonToS16_ch__8dGameComFQ24mPad4CH_eUsf
 800b3c00 0000000c 800b3c00 0 clearGameStop__8dGameComFv
 800b3c10 000000f0 800b3c10 0 setGameStop__8dGameComFv
 800b3d00 00000024 800b3d00 0 isWarning__17dWarningManager_cFv
