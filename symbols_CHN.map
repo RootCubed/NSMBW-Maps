@@ -2882,7 +2882,7 @@
 80065b40 00000040 80065b40 0 calcEatScaleRate__8dActor_cFP8dActor_c
 80065b80 00000080 80065b80 0 calcEatInScale__8dActor_cFP8dActor_c
 80065c00 00000074 80065c00 0 eatMove__8dActor_cFP8dActor_c
-80065c80 00000004 80065c80 0 hash_1B91189F_69F80DD8
+80065c80 00000004 80065c80 0 setFunsuiAct__8dActor_cFQ28dActor_c12FunsuiStat_e
 80065c90 00000004 80065c90 0 cancelFunsuiActUpper__8dActor_cFv
 80065ca0 00000004 80065ca0 0 cancelFunsuiActSide__8dActor_cFi
 80065cb0 00000004 80065cb0 0 cancelFunsuiActVanish__8dActor_cFv
